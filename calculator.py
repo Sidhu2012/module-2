@@ -1,10 +1,10 @@
-n=(int(input("enter the base")))
-n=0
-i=(int(input("enter the exponent")))
-i=0
-for s in range(1,n+1):
-    result=result*s
-for f in range(1,i+1):
-    result=result*f
+base=(int(input("enter the base")))
+
+expnent=(int(input("enter the expnent")))
+
+for base in range(1,base+1):
+    base=base*base
+for expnent in range(1,expnent+1):
+    result= base*base
 print("base")
 print("exponent")
