@@ -1,0 +1,14 @@
+total_homework=3
+completed_homework=0
+while completed_homework <=total_homework:
+    if completed_homework==1:
+        homework=("maths homework")
+    elif completed_homework<=2:
+        homework=("hindi homework")
+    else:
+        homework=("science homework")
+    completed=(input(f"have you completed homework"))
+    if completed==("yes"):
+        ("welldone")
+    else:
+        ("complete the homework fast")
