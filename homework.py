@@ -9,6 +9,9 @@ while completed_homework <=total_homework:
         homework=("science homework")
     completed=(input(f"have you completed homework"))
     if completed==("yes"):
-        ("welldone")
+        completed_homework+=1
+        total_homework+=1
+        print("well done")
     else:
         ("complete the homework fast")
+
