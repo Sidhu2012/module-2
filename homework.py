@@ -14,4 +14,9 @@ while completed_homework <=total_homework:
         print("well done")
     else:
         ("complete the homework fast")
+while test_value<=0:
+    safety_value=0
+    
+
+
 
